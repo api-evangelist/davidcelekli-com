@@ -64,5 +64,126 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-RevOps wiki and skills is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://davidcelekli.com/
+RevOps wiki and skills provides AI‑native revenue operations knowledge, tools, and community resources for high‑growth startups and public companies. The site offers detailed documentation, demos, pricing, and a growing library of large language model prompts (llms.txt) to help revenue teams automate forecasting, pipeline management, and deal workflows. Founded by David M. Celekli, the platform combines financial strategy with technical implementation to drive revenue growth and operational efficiency.
+
+**Areas:** Revenue Operations · AI · Automation · Startups · Public Companies · Knowledge Base
+
+## RevOps wiki and skills on APIs.io
+
+Everything profiled for RevOps wiki and skills is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/davidcelekli-com/](https://apis.io/providers/davidcelekli-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (6)
+
+- [RevOps wiki and skills Open source API](https://apis.io/apis/davidcelekli-com/davidcelekli-com-open-source-api/) — The Open source API from RevOps wiki and skills, for open source.
+- [RevOps wiki and skills Profile API](https://apis.io/apis/davidcelekli-com/davidcelekli-com-profile-api/) — The Profile API from RevOps wiki and skills, for profile.
+- [RevOps wiki and skills Projects API](https://apis.io/apis/davidcelekli-com/davidcelekli-com-projects-api/) — The Projects API from RevOps wiki and skills, for projects.
+- [RevOps wiki and skills Rev Ops API](https://apis.io/apis/davidcelekli-com/davidcelekli-com-revops-api/) — The RevOps API from RevOps wiki and skills, for revops.
+- [RevOps wiki and skills Skills API](https://apis.io/apis/davidcelekli-com/davidcelekli-com-skills-api/) — The Skills API from RevOps wiki and skills, for skills.
+- [RevOps wiki and skills Wiki API](https://apis.io/apis/davidcelekli-com/davidcelekli-com-wiki-api/) — The Wiki API from RevOps wiki and skills, for wiki.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [RevOps wiki and skills Agentic Access](https://apis.io/agentic-access/davidcelekli-com/davidcelekli-com-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Davidcelekli Com Context](https://apis.io/jsonld/davidcelekli-com/davidcelekli-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [RevOps wiki and skills API Rules](https://apis.io/rules/davidcelekli-com/davidcelekli-com-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [RevOps wiki and skills Domain Security](https://apis.io/security/davidcelekli-com/davidcelekli-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [RevOps wiki and skills Plans Pricing](https://apis.io/plans/davidcelekli-com/davidcelekli-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://davidcelekli.com/)
+- [Documentation](https://davidcelekli.com/developers)
+- [Getting started](https://davidcelekli.com/#projects)
+- [API reference](https://davidcelekli.com/mcp-server)
+- [Pricing](https://davidcelekli.com/pricing)
+- [Terms of service](https://davidcelekli.com/terms)
+- [Privacy policy](https://davidcelekli.com/privacy)
+- [GitHub](https://github.com/davidcelekli)
+
+## API Evangelist rating
+
+**Kin Score 49.5** — developing · rubric 0.30.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 53.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 42.9 |
+| Access clarity | 48.5 |
+
+**Agent readiness 46.0** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | yes |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/davidcelekli-com/](https://apis.io/providers/davidcelekli-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for RevOps wiki and skills: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/davidcelekli-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
